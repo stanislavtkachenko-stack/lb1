@@ -5,7 +5,7 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from validate_citations import validate_citations, REFUSAL, UNCERTAIN
-from generate_answer import generate_validated_answer
+from generate_answer import generate_validated_answer, build_messages
 
 
 def hit(key):
@@ -60,6 +60,20 @@ class CitationTests(unittest.TestCase):
     def test_empty(self):
         for text in ("", "[1]"):
             self.assertEqual(validate_citations(text, HITS)["status"], "uncertain")
+
+    def test_prompt_numbering(self):
+        messages = build_messages("Question?", HITS)
+        self.assertIn("[1] wiki-1-0001", messages[1]["content"])
+        self.assertIn("Allowed citations: [1], [2], [3]", messages[1]["content"])
+
+    @patch("generate_answer.generate_answer", return_value="Uncited fact.")
+    def test_debug_keeps_raw_but_not_as_answer(self, mock):
+        r = generate_validated_answer("Question?", HITS, debug=True)
+        self.assertEqual(r["debug_raw_answer"], "Uncited fact.")
+        self.assertEqual(r["answer"], UNCERTAIN)
+        self.assertEqual(r["status"], "uncertain")
+        self.assertNotIn("debug_raw_answer",
+                         generate_validated_answer("Question?", HITS))
 
     @patch("generate_answer.generate_answer", return_value="Fact [9].")
     def test_integration_no_retry(self, mock):
