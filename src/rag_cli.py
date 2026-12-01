@@ -18,7 +18,7 @@ DEMO_QUERIES = (
 
 
 def ask(query, *, top_k=3, candidate_k=20, rrf_k=60, model_path=None,
-        device="cpu", embedding_device="cpu", dtype="auto", max_new_tokens=128):
+        device="cpu", embedding_device="cpu", dtype="auto", max_new_tokens=128, debug=False):
     """Retrieve context, generate once, validate citations, return JSON-ready data."""
     if not isinstance(query, str) or not query.strip():
         raise ValueError("Query cannot be empty.")
@@ -34,7 +34,7 @@ def ask(query, *, top_k=3, candidate_k=20, rrf_k=60, model_path=None,
     start_generation = perf_counter()
     result = generate_validated_answer(
         query, hits, model_path=model_path, device=device,
-        dtype=dtype, max_new_tokens=max_new_tokens)
+        dtype=dtype, max_new_tokens=max_new_tokens, debug=debug)
     generation_ms = (perf_counter() - start_generation) * 1000
     return {
         "query": query,
@@ -52,6 +52,8 @@ def ask(query, *, top_k=3, candidate_k=20, rrf_k=60, model_path=None,
 
 def print_result(result):
     print(f"\nЗапит: {result['query']}")
+    if "debug_raw_answer" in result:
+        print(f"\nDEBUG (неперевірена відповідь моделі):\n{result['debug_raw_answer']!r}")
     print(f"\nВідповідь:\n{result['answer']}")
     print(f"\nСтатус: {result['status']}")
     print(f"Перевірка цитат: {'OK' if result['citation_valid'] else 'FAIL'}")
@@ -94,6 +96,7 @@ def main(argv=None):
     parser.add_argument("--dtype", choices=("auto", "float32", "float16", "bfloat16"),
                         default="auto")
     parser.add_argument("--max-new-tokens", type=int, default=128)
+    parser.add_argument("--debug", action="store_true", help="Показати неперевірений вихід моделі")
     parser.add_argument("--output", type=Path, help="Зберегти результат у JSON")
     args = parser.parse_args(argv)
     if args.demo and args.query is not None:
@@ -106,7 +109,7 @@ def main(argv=None):
     kwargs = dict(top_k=args.top_k, candidate_k=args.candidate_k, rrf_k=args.rrf_k,
                   model_path=path if Path(path).is_dir() else args.model_path,
                   device=args.device, embedding_device=args.embedding_device,
-                  dtype=args.dtype, max_new_tokens=args.max_new_tokens)
+                  dtype=args.dtype, max_new_tokens=args.max_new_tokens, debug=args.debug)
     print("SimpleWiki Assistant | Qwen2.5-3B-Instruct")
     print(f"Модель: {path} | Пристрій: {args.device} | Точність: {args.dtype}")
     print("Перший запит включає завантаження моделей.", flush=True)
