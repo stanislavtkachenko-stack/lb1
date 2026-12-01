@@ -9,3 +9,5 @@ models/
 chroma_data/
 *.log
 ~$*.docx
+
+.idea/
