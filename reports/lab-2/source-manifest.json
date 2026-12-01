@@ -1,0 +1,25 @@
+{
+  "dataset": "wikimedia/wikipedia",
+  "configuration": "20231101.simple",
+  "split": "train",
+  "revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+  "source_url": "https://huggingface.co/datasets/wikimedia/wikipedia/resolve/b04c8d1ceb2f5cd4588862100d08de323dccfbaa/20231101.simple/train-00000-of-00001.parquet",
+  "upstream_parquet_sha256_from_hub_metadata": "31bded16768a47c286becd292079122f5d7d4397a17b87d4250a00ccd581e6f0",
+  "download_method": "Hugging Face Dataset Viewer rows API; x-revision checked on every response",
+  "api_url": "https://datasets-server.huggingface.co/rows",
+  "source_documents": 241787,
+  "download_verified_at_utc": "2026-12-01T18:24:30.473317+00:00",
+  "licenses_as_listed_by_dataset": [
+    "CC-BY-SA-3.0",
+    "GFDL"
+  ],
+  "selection": "First matching unique IDs in source order; regex on title and first 500 text characters",
+  "selection_regex": "\\b(computer|computing|software|hardware|algorithm|programming|database|internet|network|artificial intelligence|machine learning|technology|engineering|mathematics|mathematical|physics|physical|chemistry|chemical|biology|biological|astronomy|astronomical|geology|geological|science|scientific|organism|species|bacterium|bacteria|molecule|atom|energy|electricity|electronic|planet|star|mineral|protein|cell|enzyme)\\b",
+  "source_rows_scanned": 5669,
+  "selected_documents": 1000,
+  "output": "data/raw/wikipedia-simple-1000.jsonl",
+  "output_bytes": 3387051,
+  "output_sha256": "9e0b379e6fe2794d8835594f3220f8f5c9cf3542c5f70dd6969a6db10bb535a8",
+  "cleaning_applied": false,
+  "chunking_applied": false
+}
