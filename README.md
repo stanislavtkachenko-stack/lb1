@@ -1,66 +1,47 @@
-# SimpleWiki Assistant Lab1
+# SimpleWiki Assistant
 
-Навчальний проєкт RAG-системи для студентів, які вивчають основи інформатики. Користувач ставить запитання англійською мовою, наприклад `What is an algorithm?`, та отримує пояснення на основі навчальних матеріалів із зазначенням джерел. Інтерфейс програми українською.
+Локальна навчальна RAG-система для студентів, які вивчають основи інформатики. Запити та відповіді англійською, CLI українською. Корпус — Simple English Wikipedia (3473 чанки).
 
-## Структура
+## Встановлення
 
-```text
-config/settings.json     # Заплановані параметри RAG-системи
-reports/lab-1/1LB.docx    # Наданий звіт лабораторної № 1
-requirements-rag.txt     # Залежності для наступних етапів
-README.md                # Опис та інструкції
-```
-
-`config/settings.json` документує цільові параметри. Поточний прототип цей файл ще не читає.
-
-## Запуск прототипу
-
-Потрібен Python 3.10 або новіший. Виконуйте команди з кореня проєкту.
+Python 3.10+ із сумісними версіями бібліотек. Виконуйте команди з кореня проєкту.
 
 ```powershell
-python src/main.py "What is an algorithm?"
-python src/main.py "data" --top-k 2
-python src/main.py
+python -m pip install -r requirements-rag.txt
 ```
 
-Остання команда вмикає інтерактивний режим; `/exit` завершує програму. Для прототипу додаткові пакети не потрібні.
-
-## Встановлення обраного стеку
-
-Стек: Python, локальна Chroma, `sentence-transformers/all-MiniLM-L6-v2`, `qwen2.5:3b` через Ollama. Наступні кроки готують середовище для подальших лабораторних, але самі по собі не вмикають RAG у поточному прототипі.
-
-### Python-залежності (Windows PowerShell)
+Потрібні підготовлений корпус у data/processed/, векторний індекс chroma_data/ та локальна модель Qwen2.5-3B-Instruct. Якщо індекс відсутній, після підготовки корпусу виконайте:
 
 ```powershell
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install --upgrade pip
-.\.venv\Scripts\python.exe -m pip install -r requirements-rag.txt
-.\.venv\Scripts\python.exe -c "import chromadb; from sentence_transformers import SentenceTransformer; print('Імпорти працюють')"
+python src/embed_corpus.py
+python src/build_index.py
 ```
 
-Для завантаження моделі ембедингів потрібен інтернет:
+Модель Qwen завантажується через Transformers з локальних файлів. Ollama не потрібна. Вкажіть власний шлях до каталогу моделі з config.json:
 
 ```powershell
-.\.venv\Scripts\python.exe -c "from sentence_transformers import SentenceTransformer; model = SentenceTransformer('sentence-transformers/all-MiniLM-L6-v2'); print(model.encode(['What is an algorithm?']).shape)"
+$env:QWEN_MODEL_PATH = "D:\path\to\qwen2.5-3b"
+python src/rag_cli.py "What is HTML used for?" --max-new-tokens 96
+python src/rag_cli.py --dtype bfloat16 --max-new-tokens 96
+python src/rag_cli.py --demo --dtype bfloat16 --max-new-tokens 96 --output reports/lab-4/demo-results.json
 ```
 
-### Ollama та модель генерації
+BF16 зменшує обсяг пам'яті для ваг, але залежить від підтримки процесором. Якщо виникають проблеми, використовуйте --dtype float32. У інтерактивному режимі /exit завершує роботу. Перший запит включає завантаження моделей. Для наступних запитів у тому самому процесі моделі повторно використовуються.
 
-Встановіть [Ollama для Windows](https://ollama.com/download/windows), запустіть застосунок і відкрийте новий термінал.
+## Компоненти
+
+- src/dense_search.py — щільний пошук.
+- src/bm25_search.py — BM25.
+- src/hybrid_search.py — RRF.
+- src/generate_answer.py — локальна генерація.
+- src/validate_citations.py — перевірка цитат поточного контексту.
+- src/rag_cli.py — інтегрований інтерфейс.
 
 ```powershell
-ollama pull qwen2.5:3b
-ollama run qwen2.5:3b
+python -m unittest discover -s tests -p "test_*.py" -v
 ```
 
-Якщо локальний сервер Ollama не запущено, виконайте `ollama serve` в окремому терміналі. Завантаження моделей потребує інтернету та вільного місця на диску; швидкість роботи залежить від комп’ютера.
+Звіти: [ЛР №4](reports/lab-4/report.md), [порівняння пошуку](reports/lab-4/search-comparison.json).
 
-## Джерела
-
-- [Корпус Wikipedia](https://huggingface.co/datasets/wikimedia/wikipedia).
-- [Встановлення Chroma](https://docs.trychroma.com/docs/overview/getting-started).
-- [Встановлення Sentence Transformers](https://sbert.net/docs/installation.html).
-- [Модель ембедингів](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2).
-- [Qwen2.5 в Ollama](https://ollama.com/library/qwen2.5).
-
-README підготовлено за допомогою ШІ. Тег лабораторної роботи: `lab-1`.
+Корпус: [Wikimedia Wikipedia](https://huggingface.co/datasets/wikimedia/wikipedia), [data card](reports/lab-2/data-card.md).
+Документацію та програмний код підготовлено за участю ШІ.
