@@ -1,0 +1,12 @@
+{
+  "project_name": "SimpleWiki Assistant",
+  "dataset": "wikimedia/wikipedia",
+  "dataset_config": "20231101.simple",
+  "target_documents": 1000,
+  "vector_store": "chroma",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "generation_model": "qwen2.5:3b",
+  "ollama_url": "http://localhost:11434",
+  "top_k": 3,
+  "status": "planned_configuration_not_loaded_by_demo"
+}

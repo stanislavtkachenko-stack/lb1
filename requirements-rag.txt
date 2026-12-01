@@ -1,0 +1,4 @@
+# Optional dependencies for the planned RAG implementation.
+chromadb
+sentence-transformers
+datasets
