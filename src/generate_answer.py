@@ -8,7 +8,7 @@ from time import perf_counter
 
 ROOT = Path(__file__).resolve().parents[1]
 MODEL_NAME = "Qwen/Qwen2.5-3B-Instruct"
-REFUSAL = "I do not have enough information in the provided context."
+from validate_citations import REFUSAL, validate_citations
 MAX_NEW_TOKENS = 256
 SYSTEM_PROMPT = (
     "You are SimpleWiki Assistant, an educational assistant. "
@@ -123,6 +123,12 @@ def generate_answer(query, hits, *, model_path=None, device="cpu",
     return generator.generate(messages, max_new_tokens)
 
 
+def generate_validated_answer(query, hits, **kwargs):
+    """Generate once, then enforce the per-request citation contract."""
+    raw_answer = generate_answer(query, hits, **kwargs)
+    return validate_citations(raw_answer, hits)
+
+
 def main():
     parser = argparse.ArgumentParser(description="SimpleWiki local generation")
     parser.add_argument("query")
@@ -146,17 +152,23 @@ def main():
         print(f"[{number}] {hit['chunk_id']} | {hit['title']} | {hit['url']}")
     if len(hits) < 3:
         print(REFUSAL)
+        print("Status: refused")
         return
     if args.show_prompt:
         print(json.dumps(build_messages(args.query, hits), ensure_ascii=False, indent=2))
     print(f"Model: {resolve_model_path(args.model_path)}", flush=True)
     start = perf_counter()
-    answer = generate_answer(args.query, hits, model_path=args.model_path,
-                             device=args.device, dtype=args.dtype,
-                             max_new_tokens=args.max_new_tokens)
-    print(f"\nAnswer:\n{answer}")
+    result = generate_validated_answer(
+        args.query, hits, model_path=args.model_path, device=args.device,
+        dtype=args.dtype, max_new_tokens=args.max_new_tokens)
+    print(f"\nAnswer:\n{result['answer']}")
+    print(f"Status: {result['status']}")
+    print(f"Citation contract valid: {result['citation_valid']}")
+    for source in result["citations"]:
+        print(f"[{source['number']}] {source['chunk_id']} | {source['title']} | {source['url']}")
+    for error in result["errors"]:
+        print(f"Citation error: {error}")
     print(f"Generation including model loading: {perf_counter()-start:.2f} seconds")
-    print("Citation validation is not enabled yet (lab 4 task 5).")
 
 
 if __name__ == "__main__":
