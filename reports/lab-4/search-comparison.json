@@ -1,0 +1,476 @@
+{
+  "corpus_count": 3473,
+  "corpus_sha256": "35452f0f29bbc8cd9f31cc05c44ad039cb773ee5cac04b263d1fb21a58e70321",
+  "top_k": 5,
+  "repeats": 3,
+  "bm25": {
+    "k1": 1.5,
+    "b": 0.75
+  },
+  "ef_search": 20,
+  "timing_scope": "retrieval including query encoding/tokenization; excludes initialization",
+  "summary": {
+    "dense": {
+      "hits_at_5": 5,
+      "recall_at_5": 1.0,
+      "median_of_query_medians_ms": 14.731300001585623
+    },
+    "bm25": {
+      "hits_at_5": 5,
+      "recall_at_5": 1.0,
+      "median_of_query_medians_ms": 7.956400000693975
+    }
+  },
+  "queries": [
+    {
+      "query_id": "q04",
+      "query": "How does a multitasking operating system let several programs run?",
+      "expected_chunk_id": "wiki-587-0002",
+      "dense": {
+        "expected_rank": 2,
+        "hit_at_5": true,
+        "median_ms": 14.466599997831509,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "wiki-13975-0001",
+            "title": "Computer multitasking",
+            "score": 0.7331680059432983,
+            "url": "https://simple.wikipedia.org/wiki/Computer%20multitasking"
+          },
+          {
+            "rank": 2,
+            "chunk_id": "wiki-587-0002",
+            "title": "Operating system",
+            "score": 0.631726861000061,
+            "url": "https://simple.wikipedia.org/wiki/Operating%20system"
+          },
+          {
+            "rank": 3,
+            "chunk_id": "wiki-112-0015",
+            "title": "Computer",
+            "score": 0.608500599861145,
+            "url": "https://simple.wikipedia.org/wiki/Computer"
+          },
+          {
+            "rank": 4,
+            "chunk_id": "wiki-13976-0001",
+            "title": "Multithreading",
+            "score": 0.6006557941436768,
+            "url": "https://simple.wikipedia.org/wiki/Multithreading"
+          },
+          {
+            "rank": 5,
+            "chunk_id": "wiki-13974-0001",
+            "title": "Multiprocessing",
+            "score": 0.5921620726585388,
+            "url": "https://simple.wikipedia.org/wiki/Multiprocessing"
+          }
+        ]
+      },
+      "bm25": {
+        "expected_rank": 1,
+        "hit_at_5": true,
+        "median_ms": 7.8524000018660445,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "wiki-587-0002",
+            "title": "Operating system",
+            "score": 27.69855442056108,
+            "url": "https://simple.wikipedia.org/wiki/Operating%20system"
+          },
+          {
+            "rank": 2,
+            "chunk_id": "wiki-4822-0002",
+            "title": "UNIX",
+            "score": 22.32928693294118,
+            "url": "https://simple.wikipedia.org/wiki/UNIX"
+          },
+          {
+            "rank": 3,
+            "chunk_id": "wiki-13975-0001",
+            "title": "Computer multitasking",
+            "score": 22.069410882074628,
+            "url": "https://simple.wikipedia.org/wiki/Computer%20multitasking"
+          },
+          {
+            "rank": 4,
+            "chunk_id": "wiki-4822-0001",
+            "title": "UNIX",
+            "score": 20.982413016603456,
+            "url": "https://simple.wikipedia.org/wiki/UNIX"
+          },
+          {
+            "rank": 5,
+            "chunk_id": "wiki-8434-0001",
+            "title": "FreeBSD",
+            "score": 17.882781202645955,
+            "url": "https://simple.wikipedia.org/wiki/FreeBSD"
+          }
+        ]
+      },
+      "overlap_at_5": 2
+    },
+    {
+      "query_id": "q08",
+      "query": "What is computer software?",
+      "expected_chunk_id": "wiki-1987-0001",
+      "dense": {
+        "expected_rank": 1,
+        "hit_at_5": true,
+        "median_ms": 15.548700001090765,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "wiki-1987-0001",
+            "title": "Software",
+            "score": 0.7619821429252625,
+            "url": "https://simple.wikipedia.org/wiki/Software"
+          },
+          {
+            "rank": 2,
+            "chunk_id": "wiki-1987-0003",
+            "title": "Software",
+            "score": 0.7128151655197144,
+            "url": "https://simple.wikipedia.org/wiki/Software"
+          },
+          {
+            "rank": 3,
+            "chunk_id": "wiki-1987-0002",
+            "title": "Software",
+            "score": 0.6436728835105896,
+            "url": "https://simple.wikipedia.org/wiki/Software"
+          },
+          {
+            "rank": 4,
+            "chunk_id": "wiki-2957-0001",
+            "title": "Computer program",
+            "score": 0.6417245864868164,
+            "url": "https://simple.wikipedia.org/wiki/Computer%20program"
+          },
+          {
+            "rank": 5,
+            "chunk_id": "wiki-112-0003",
+            "title": "Computer",
+            "score": 0.6327692270278931,
+            "url": "https://simple.wikipedia.org/wiki/Computer"
+          }
+        ]
+      },
+      "bm25": {
+        "expected_rank": 3,
+        "hit_at_5": true,
+        "median_ms": 5.554999999731081,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "wiki-7432-0002",
+            "title": "Software engineering",
+            "score": 14.49747437653119,
+            "url": "https://simple.wikipedia.org/wiki/Software%20engineering"
+          },
+          {
+            "rank": 2,
+            "chunk_id": "wiki-7432-0001",
+            "title": "Software engineering",
+            "score": 14.180096579103074,
+            "url": "https://simple.wikipedia.org/wiki/Software%20engineering"
+          },
+          {
+            "rank": 3,
+            "chunk_id": "wiki-1987-0001",
+            "title": "Software",
+            "score": 13.192955473203387,
+            "url": "https://simple.wikipedia.org/wiki/Software"
+          },
+          {
+            "rank": 4,
+            "chunk_id": "wiki-4645-0001",
+            "title": "Computer hardware",
+            "score": 13.087584313781964,
+            "url": "https://simple.wikipedia.org/wiki/Computer%20hardware"
+          },
+          {
+            "rank": 5,
+            "chunk_id": "wiki-110-0005",
+            "title": "Computer science",
+            "score": 12.865506802220668,
+            "url": "https://simple.wikipedia.org/wiki/Computer%20science"
+          }
+        ]
+      },
+      "overlap_at_5": 1
+    },
+    {
+      "query_id": "q11",
+      "query": "What is HTML used for?",
+      "expected_chunk_id": "wiki-3032-0001",
+      "dense": {
+        "expected_rank": 1,
+        "hit_at_5": true,
+        "median_ms": 14.552399999956833,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "wiki-3032-0001",
+            "title": "HTML",
+            "score": 0.811548113822937,
+            "url": "https://simple.wikipedia.org/wiki/HTML"
+          },
+          {
+            "rank": 2,
+            "chunk_id": "wiki-3032-0002",
+            "title": "HTML",
+            "score": 0.6116186380386353,
+            "url": "https://simple.wikipedia.org/wiki/HTML"
+          },
+          {
+            "rank": 3,
+            "chunk_id": "wiki-3427-0018",
+            "title": "Internet Explorer",
+            "score": 0.584260106086731,
+            "url": "https://simple.wikipedia.org/wiki/Internet%20Explorer"
+          },
+          {
+            "rank": 4,
+            "chunk_id": "wiki-3427-0019",
+            "title": "Internet Explorer",
+            "score": 0.5819368362426758,
+            "url": "https://simple.wikipedia.org/wiki/Internet%20Explorer"
+          },
+          {
+            "rank": 5,
+            "chunk_id": "wiki-445-0001",
+            "title": "Link",
+            "score": 0.5429679155349731,
+            "url": "https://simple.wikipedia.org/wiki/Link"
+          }
+        ]
+      },
+      "bm25": {
+        "expected_rank": 1,
+        "hit_at_5": true,
+        "median_ms": 7.956400000693975,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "wiki-3032-0001",
+            "title": "HTML",
+            "score": 15.003279135199607,
+            "url": "https://simple.wikipedia.org/wiki/HTML"
+          },
+          {
+            "rank": 2,
+            "chunk_id": "wiki-912-0002",
+            "title": "Web browser",
+            "score": 12.480745899059528,
+            "url": "https://simple.wikipedia.org/wiki/Web%20browser"
+          },
+          {
+            "rank": 3,
+            "chunk_id": "wiki-3427-0019",
+            "title": "Internet Explorer",
+            "score": 11.870962075449917,
+            "url": "https://simple.wikipedia.org/wiki/Internet%20Explorer"
+          },
+          {
+            "rank": 4,
+            "chunk_id": "wiki-3032-0002",
+            "title": "HTML",
+            "score": 11.510138038053473,
+            "url": "https://simple.wikipedia.org/wiki/HTML"
+          },
+          {
+            "rank": 5,
+            "chunk_id": "wiki-3427-0025",
+            "title": "Internet Explorer",
+            "score": 10.897680689907414,
+            "url": "https://simple.wikipedia.org/wiki/Internet%20Explorer"
+          }
+        ]
+      },
+      "overlap_at_5": 3
+    },
+    {
+      "query_id": "q14",
+      "query": "What is the output of a lexical analyzer in a compiler?",
+      "expected_chunk_id": "wiki-3742-0002",
+      "dense": {
+        "expected_rank": 1,
+        "hit_at_5": true,
+        "median_ms": 14.731300001585623,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "wiki-3742-0002",
+            "title": "Compiler",
+            "score": 0.8162878155708313,
+            "url": "https://simple.wikipedia.org/wiki/Compiler"
+          },
+          {
+            "rank": 2,
+            "chunk_id": "wiki-3742-0005",
+            "title": "Compiler",
+            "score": 0.5977931022644043,
+            "url": "https://simple.wikipedia.org/wiki/Compiler"
+          },
+          {
+            "rank": 3,
+            "chunk_id": "wiki-3742-0003",
+            "title": "Compiler",
+            "score": 0.5179589986801147,
+            "url": "https://simple.wikipedia.org/wiki/Compiler"
+          },
+          {
+            "rank": 4,
+            "chunk_id": "wiki-3742-0004",
+            "title": "Compiler",
+            "score": 0.4777979850769043,
+            "url": "https://simple.wikipedia.org/wiki/Compiler"
+          },
+          {
+            "rank": 5,
+            "chunk_id": "wiki-3742-0001",
+            "title": "Compiler",
+            "score": 0.4595673680305481,
+            "url": "https://simple.wikipedia.org/wiki/Compiler"
+          }
+        ]
+      },
+      "bm25": {
+        "expected_rank": 1,
+        "hit_at_5": true,
+        "median_ms": 14.889899997797329,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "wiki-3742-0002",
+            "title": "Compiler",
+            "score": 37.81690509370032,
+            "url": "https://simple.wikipedia.org/wiki/Compiler"
+          },
+          {
+            "rank": 2,
+            "chunk_id": "wiki-3742-0005",
+            "title": "Compiler",
+            "score": 21.0558157965106,
+            "url": "https://simple.wikipedia.org/wiki/Compiler"
+          },
+          {
+            "rank": 3,
+            "chunk_id": "wiki-3742-0001",
+            "title": "Compiler",
+            "score": 14.518829078207865,
+            "url": "https://simple.wikipedia.org/wiki/Compiler"
+          },
+          {
+            "rank": 4,
+            "chunk_id": "wiki-3742-0004",
+            "title": "Compiler",
+            "score": 10.871445788367975,
+            "url": "https://simple.wikipedia.org/wiki/Compiler"
+          },
+          {
+            "rank": 5,
+            "chunk_id": "wiki-6362-0010",
+            "title": "Programming language",
+            "score": 10.80001786181659,
+            "url": "https://simple.wikipedia.org/wiki/Programming%20language"
+          }
+        ]
+      },
+      "overlap_at_5": 4
+    },
+    {
+      "query_id": "q20",
+      "query": "How many bits are usually in a byte?",
+      "expected_chunk_id": "wiki-14471-0001",
+      "dense": {
+        "expected_rank": 1,
+        "hit_at_5": true,
+        "median_ms": 15.202899998257635,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "wiki-14471-0001",
+            "title": "Byte",
+            "score": 0.7012510895729065,
+            "url": "https://simple.wikipedia.org/wiki/Byte"
+          },
+          {
+            "rank": 2,
+            "chunk_id": "wiki-14471-0002",
+            "title": "Byte",
+            "score": 0.6793832182884216,
+            "url": "https://simple.wikipedia.org/wiki/Byte"
+          },
+          {
+            "rank": 3,
+            "chunk_id": "wiki-3755-0001",
+            "title": "Computer jargon",
+            "score": 0.6133853197097778,
+            "url": "https://simple.wikipedia.org/wiki/Computer%20jargon"
+          },
+          {
+            "rank": 4,
+            "chunk_id": "wiki-13163-0001",
+            "title": "Megabyte",
+            "score": 0.5366944074630737,
+            "url": "https://simple.wikipedia.org/wiki/Megabyte"
+          },
+          {
+            "rank": 5,
+            "chunk_id": "wiki-14471-0003",
+            "title": "Byte",
+            "score": 0.5341463088989258,
+            "url": "https://simple.wikipedia.org/wiki/Byte"
+          }
+        ]
+      },
+      "bm25": {
+        "expected_rank": 1,
+        "hit_at_5": true,
+        "median_ms": 13.741599999775644,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "wiki-14471-0001",
+            "title": "Byte",
+            "score": 26.67561461161156,
+            "url": "https://simple.wikipedia.org/wiki/Byte"
+          },
+          {
+            "rank": 2,
+            "chunk_id": "wiki-14471-0002",
+            "title": "Byte",
+            "score": 22.559768745149917,
+            "url": "https://simple.wikipedia.org/wiki/Byte"
+          },
+          {
+            "rank": 3,
+            "chunk_id": "wiki-3755-0001",
+            "title": "Computer jargon",
+            "score": 17.02446669593718,
+            "url": "https://simple.wikipedia.org/wiki/Computer%20jargon"
+          },
+          {
+            "rank": 4,
+            "chunk_id": "wiki-2024-0003",
+            "title": "IP address",
+            "score": 12.99518640545474,
+            "url": "https://simple.wikipedia.org/wiki/IP%20address"
+          },
+          {
+            "rank": 5,
+            "chunk_id": "wiki-14471-0003",
+            "title": "Byte",
+            "score": 11.50550714624517,
+            "url": "https://simple.wikipedia.org/wiki/Byte"
+          }
+        ]
+      },
+      "overlap_at_5": 4
+    }
+  ]
+}
