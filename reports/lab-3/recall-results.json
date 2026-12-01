@@ -1,0 +1,2472 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "corpus_sha256": "35452f0f29bbc8cd9f31cc05c44ad039cb773ee5cac04b263d1fb21a58e70321",
+  "query_count": 20,
+  "corpus_count": 3473,
+  "repetitions": 3,
+  "timing_scope": "Chroma query only; excludes model loading and encoding",
+  "original_ef_search": 100,
+  "best_ef_search": 20,
+  "active_ef_search": 20,
+  "selection_rule": "maximize sum of recalls; tie: Recall@5, Recall@10, smaller ef_search",
+  "experiments": [
+    {
+      "ef_search": 20,
+      "hits_at_5": 20,
+      "hits_at_10": 20,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "queries": [
+        {
+          "query_id": "q01",
+          "query": "What do computer scientists study?",
+          "expected_chunk_id": "wiki-110-0001",
+          "rank": 2,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-110-0005",
+            "wiki-110-0001",
+            "wiki-110-0004",
+            "wiki-6361-0001",
+            "wiki-112-0003",
+            "wiki-112-0014",
+            "wiki-591-0012",
+            "wiki-110-0003",
+            "wiki-2957-0001",
+            "wiki-112-0002"
+          ]
+        },
+        {
+          "query_id": "q02",
+          "query": "What are the four main operations performed by a computer?",
+          "expected_chunk_id": "wiki-112-0002",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-112-0002",
+            "wiki-112-0014",
+            "wiki-5760-0001",
+            "wiki-112-0015",
+            "wiki-2957-0001",
+            "wiki-110-0005",
+            "wiki-112-0003",
+            "wiki-16971-0002",
+            "wiki-17376-0001",
+            "wiki-112-0001"
+          ]
+        },
+        {
+          "query_id": "q03",
+          "query": "What is the Internet and what kinds of networks does it connect?",
+          "expected_chunk_id": "wiki-362-0001",
+          "rank": 2,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-16976-0001",
+            "wiki-362-0001",
+            "wiki-17473-0001",
+            "wiki-112-0016",
+            "wiki-362-0002",
+            "wiki-17473-0004",
+            "wiki-794-0001",
+            "wiki-537-0001",
+            "wiki-17473-0002",
+            "wiki-7836-0001"
+          ]
+        },
+        {
+          "query_id": "q04",
+          "query": "How does a multitasking operating system let several programs run?",
+          "expected_chunk_id": "wiki-587-0002",
+          "rank": 2,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-13975-0001",
+            "wiki-587-0002",
+            "wiki-112-0015",
+            "wiki-13976-0001",
+            "wiki-13974-0001",
+            "wiki-587-0001",
+            "wiki-17376-0011",
+            "wiki-17376-0012",
+            "wiki-2957-0001",
+            "wiki-587-0003"
+          ]
+        },
+        {
+          "query_id": "q05",
+          "query": "How does a search engine find information on the web?",
+          "expected_chunk_id": "wiki-774-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-774-0001",
+            "wiki-774-0003",
+            "wiki-774-0002",
+            "wiki-774-0004",
+            "wiki-774-0005",
+            "wiki-924-0001",
+            "wiki-912-0002",
+            "wiki-908-0002",
+            "wiki-912-0001",
+            "wiki-905-0001"
+          ]
+        },
+        {
+          "query_id": "q06",
+          "query": "Who invented the World Wide Web and when?",
+          "expected_chunk_id": "wiki-905-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-905-0001",
+            "wiki-362-0001",
+            "wiki-3591-0001",
+            "wiki-112-0005",
+            "wiki-112-0006",
+            "wiki-12574-0001",
+            "wiki-912-0001",
+            "wiki-112-0007",
+            "wiki-17768-0002",
+            "wiki-3280-0010"
+          ]
+        },
+        {
+          "query_id": "q07",
+          "query": "What type of application allows users to read web pages?",
+          "expected_chunk_id": "wiki-912-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-912-0001",
+            "wiki-912-0002",
+            "wiki-908-0002",
+            "wiki-3427-0020",
+            "wiki-924-0001",
+            "wiki-3427-0024",
+            "wiki-905-0001",
+            "wiki-358-0001",
+            "wiki-3427-0034",
+            "wiki-3427-0025"
+          ]
+        },
+        {
+          "query_id": "q08",
+          "query": "What is computer software?",
+          "expected_chunk_id": "wiki-1987-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-1987-0001",
+            "wiki-1987-0003",
+            "wiki-1987-0002",
+            "wiki-2957-0001",
+            "wiki-112-0003",
+            "wiki-2957-0002",
+            "wiki-112-0014",
+            "wiki-112-0001",
+            "wiki-6361-0001",
+            "wiki-7111-0006"
+          ]
+        },
+        {
+          "query_id": "q09",
+          "query": "What is a computer program?",
+          "expected_chunk_id": "wiki-2957-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-2957-0001",
+            "wiki-112-0003",
+            "wiki-112-0001",
+            "wiki-6362-0001",
+            "wiki-1987-0001",
+            "wiki-6361-0001",
+            "wiki-112-0014",
+            "wiki-620-0001",
+            "wiki-1987-0003",
+            "wiki-2957-0002"
+          ]
+        },
+        {
+          "query_id": "q10",
+          "query": "What does metadata mean?",
+          "expected_chunk_id": "wiki-2958-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-2958-0001",
+            "wiki-3755-0001",
+            "wiki-3609-0001",
+            "wiki-17473-0002",
+            "wiki-7390-0001",
+            "wiki-1937-0001",
+            "wiki-3032-0001",
+            "wiki-7109-0001",
+            "wiki-217-0003",
+            "wiki-3755-0002"
+          ]
+        },
+        {
+          "query_id": "q11",
+          "query": "What is HTML used for?",
+          "expected_chunk_id": "wiki-3032-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-3032-0001",
+            "wiki-3032-0002",
+            "wiki-3427-0018",
+            "wiki-3427-0019",
+            "wiki-445-0001",
+            "wiki-912-0002",
+            "wiki-3427-0025",
+            "wiki-905-0001",
+            "wiki-924-0001",
+            "wiki-912-0001"
+          ]
+        },
+        {
+          "query_id": "q12",
+          "query": "What makes the Linux kernel free software?",
+          "expected_chunk_id": "wiki-3620-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-3620-0001",
+            "wiki-3620-0009",
+            "wiki-3620-0002",
+            "wiki-7890-0001",
+            "wiki-3620-0003",
+            "wiki-3620-0010",
+            "wiki-3620-0008",
+            "wiki-3620-0004",
+            "wiki-4822-0003",
+            "wiki-8434-0001"
+          ]
+        },
+        {
+          "query_id": "q13",
+          "query": "What is the difference between downloading and uploading?",
+          "expected_chunk_id": "wiki-3625-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-3625-0001",
+            "wiki-16976-0001",
+            "wiki-3755-0002",
+            "wiki-794-0002",
+            "wiki-8676-0001",
+            "wiki-3427-0027",
+            "wiki-3741-0001",
+            "wiki-17473-0001",
+            "wiki-3755-0003",
+            "wiki-794-0001"
+          ]
+        },
+        {
+          "query_id": "q14",
+          "query": "What is the output of a lexical analyzer in a compiler?",
+          "expected_chunk_id": "wiki-3742-0002",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-3742-0002",
+            "wiki-3742-0005",
+            "wiki-3742-0003",
+            "wiki-3742-0004",
+            "wiki-3742-0001",
+            "wiki-7628-0003",
+            "wiki-3925-0002",
+            "wiki-7535-0003",
+            "wiki-7628-0001",
+            "wiki-6362-0001"
+          ]
+        },
+        {
+          "query_id": "q15",
+          "query": "How does a computer mouse control the cursor?",
+          "expected_chunk_id": "wiki-4690-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-4690-0001",
+            "wiki-4690-0004",
+            "wiki-4690-0002",
+            "wiki-4690-0005",
+            "wiki-4690-0003",
+            "wiki-4757-0001",
+            "wiki-508-0003",
+            "wiki-15901-0001",
+            "wiki-112-0002",
+            "wiki-112-0019"
+          ]
+        },
+        {
+          "query_id": "q16",
+          "query": "What is a microprocessor?",
+          "expected_chunk_id": "wiki-5760-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-5760-0001",
+            "wiki-17376-0001",
+            "wiki-17376-0002",
+            "wiki-5760-0002",
+            "wiki-17376-0012",
+            "wiki-17376-0010",
+            "wiki-13974-0001",
+            "wiki-112-0001",
+            "wiki-2957-0001",
+            "wiki-112-0003"
+          ]
+        },
+        {
+          "query_id": "q17",
+          "query": "What are some applications of computer-generated graphics?",
+          "expected_chunk_id": "wiki-6333-0001",
+          "rank": 2,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-6333-0002",
+            "wiki-6333-0001",
+            "wiki-6333-0003",
+            "wiki-9594-0001",
+            "wiki-9594-0006",
+            "wiki-8180-0001",
+            "wiki-17-0001",
+            "wiki-7111-0006",
+            "wiki-3620-0006",
+            "wiki-8610-0001"
+          ]
+        },
+        {
+          "query_id": "q18",
+          "query": "What is artificial intelligence in computing?",
+          "expected_chunk_id": "wiki-6360-0001",
+          "rank": 3,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-6360-0002",
+            "wiki-6360-0003",
+            "wiki-6360-0001",
+            "wiki-6360-0004",
+            "wiki-112-0001",
+            "wiki-110-0005",
+            "wiki-112-0002",
+            "wiki-112-0003",
+            "wiki-2957-0001",
+            "wiki-110-0001"
+          ]
+        },
+        {
+          "query_id": "q19",
+          "query": "Why do high-level programming languages require less knowledge of hardware?",
+          "expected_chunk_id": "wiki-6362-0002",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-6362-0002",
+            "wiki-112-0003",
+            "wiki-4645-0001",
+            "wiki-7628-0002",
+            "wiki-6362-0001",
+            "wiki-112-0008",
+            "wiki-17376-0002",
+            "wiki-6362-0003",
+            "wiki-7136-0026",
+            "wiki-112-0005"
+          ]
+        },
+        {
+          "query_id": "q20",
+          "query": "How many bits are usually in a byte?",
+          "expected_chunk_id": "wiki-14471-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-14471-0001",
+            "wiki-14471-0002",
+            "wiki-3755-0001",
+            "wiki-13163-0001",
+            "wiki-14471-0003",
+            "wiki-4904-0001",
+            "wiki-17376-0004",
+            "wiki-14470-0001",
+            "wiki-528-0003",
+            "wiki-3755-0002"
+          ]
+        }
+      ],
+      "median_search_ms": 1.3939000000391388
+    },
+    {
+      "ef_search": 50,
+      "hits_at_5": 20,
+      "hits_at_10": 20,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "queries": [
+        {
+          "query_id": "q01",
+          "query": "What do computer scientists study?",
+          "expected_chunk_id": "wiki-110-0001",
+          "rank": 2,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-110-0005",
+            "wiki-110-0001",
+            "wiki-110-0004",
+            "wiki-6361-0001",
+            "wiki-112-0003",
+            "wiki-112-0014",
+            "wiki-591-0012",
+            "wiki-110-0003",
+            "wiki-2957-0001",
+            "wiki-112-0002"
+          ]
+        },
+        {
+          "query_id": "q02",
+          "query": "What are the four main operations performed by a computer?",
+          "expected_chunk_id": "wiki-112-0002",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-112-0002",
+            "wiki-112-0014",
+            "wiki-5760-0001",
+            "wiki-112-0015",
+            "wiki-2957-0001",
+            "wiki-110-0005",
+            "wiki-112-0003",
+            "wiki-16971-0002",
+            "wiki-17376-0001",
+            "wiki-112-0001"
+          ]
+        },
+        {
+          "query_id": "q03",
+          "query": "What is the Internet and what kinds of networks does it connect?",
+          "expected_chunk_id": "wiki-362-0001",
+          "rank": 2,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-16976-0001",
+            "wiki-362-0001",
+            "wiki-17473-0001",
+            "wiki-112-0016",
+            "wiki-362-0002",
+            "wiki-17473-0004",
+            "wiki-794-0001",
+            "wiki-537-0001",
+            "wiki-17473-0002",
+            "wiki-7836-0001"
+          ]
+        },
+        {
+          "query_id": "q04",
+          "query": "How does a multitasking operating system let several programs run?",
+          "expected_chunk_id": "wiki-587-0002",
+          "rank": 2,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-13975-0001",
+            "wiki-587-0002",
+            "wiki-112-0015",
+            "wiki-13976-0001",
+            "wiki-13974-0001",
+            "wiki-587-0001",
+            "wiki-17376-0011",
+            "wiki-17376-0012",
+            "wiki-2957-0001",
+            "wiki-587-0003"
+          ]
+        },
+        {
+          "query_id": "q05",
+          "query": "How does a search engine find information on the web?",
+          "expected_chunk_id": "wiki-774-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-774-0001",
+            "wiki-774-0003",
+            "wiki-774-0002",
+            "wiki-774-0004",
+            "wiki-774-0005",
+            "wiki-924-0001",
+            "wiki-912-0002",
+            "wiki-908-0002",
+            "wiki-912-0001",
+            "wiki-905-0001"
+          ]
+        },
+        {
+          "query_id": "q06",
+          "query": "Who invented the World Wide Web and when?",
+          "expected_chunk_id": "wiki-905-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-905-0001",
+            "wiki-362-0001",
+            "wiki-3591-0001",
+            "wiki-112-0005",
+            "wiki-112-0006",
+            "wiki-12574-0001",
+            "wiki-912-0001",
+            "wiki-112-0007",
+            "wiki-17768-0002",
+            "wiki-3280-0010"
+          ]
+        },
+        {
+          "query_id": "q07",
+          "query": "What type of application allows users to read web pages?",
+          "expected_chunk_id": "wiki-912-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-912-0001",
+            "wiki-912-0002",
+            "wiki-908-0002",
+            "wiki-3427-0020",
+            "wiki-924-0001",
+            "wiki-3427-0024",
+            "wiki-905-0001",
+            "wiki-358-0001",
+            "wiki-3427-0034",
+            "wiki-3427-0025"
+          ]
+        },
+        {
+          "query_id": "q08",
+          "query": "What is computer software?",
+          "expected_chunk_id": "wiki-1987-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-1987-0001",
+            "wiki-1987-0003",
+            "wiki-1987-0002",
+            "wiki-2957-0001",
+            "wiki-112-0003",
+            "wiki-2957-0002",
+            "wiki-112-0014",
+            "wiki-112-0001",
+            "wiki-6361-0001",
+            "wiki-7111-0006"
+          ]
+        },
+        {
+          "query_id": "q09",
+          "query": "What is a computer program?",
+          "expected_chunk_id": "wiki-2957-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-2957-0001",
+            "wiki-112-0003",
+            "wiki-112-0001",
+            "wiki-6362-0001",
+            "wiki-1987-0001",
+            "wiki-6361-0001",
+            "wiki-112-0014",
+            "wiki-620-0001",
+            "wiki-1987-0003",
+            "wiki-2957-0002"
+          ]
+        },
+        {
+          "query_id": "q10",
+          "query": "What does metadata mean?",
+          "expected_chunk_id": "wiki-2958-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-2958-0001",
+            "wiki-3755-0001",
+            "wiki-3609-0001",
+            "wiki-17473-0002",
+            "wiki-7390-0001",
+            "wiki-1937-0001",
+            "wiki-3032-0001",
+            "wiki-7109-0001",
+            "wiki-217-0003",
+            "wiki-3755-0002"
+          ]
+        },
+        {
+          "query_id": "q11",
+          "query": "What is HTML used for?",
+          "expected_chunk_id": "wiki-3032-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-3032-0001",
+            "wiki-3032-0002",
+            "wiki-3427-0018",
+            "wiki-3427-0019",
+            "wiki-445-0001",
+            "wiki-912-0002",
+            "wiki-3427-0025",
+            "wiki-905-0001",
+            "wiki-924-0001",
+            "wiki-912-0001"
+          ]
+        },
+        {
+          "query_id": "q12",
+          "query": "What makes the Linux kernel free software?",
+          "expected_chunk_id": "wiki-3620-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-3620-0001",
+            "wiki-3620-0009",
+            "wiki-3620-0002",
+            "wiki-7890-0001",
+            "wiki-3620-0003",
+            "wiki-3620-0010",
+            "wiki-3620-0008",
+            "wiki-3620-0004",
+            "wiki-4822-0003",
+            "wiki-8434-0001"
+          ]
+        },
+        {
+          "query_id": "q13",
+          "query": "What is the difference between downloading and uploading?",
+          "expected_chunk_id": "wiki-3625-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-3625-0001",
+            "wiki-16976-0001",
+            "wiki-3755-0002",
+            "wiki-794-0002",
+            "wiki-8676-0001",
+            "wiki-3427-0027",
+            "wiki-3741-0001",
+            "wiki-17473-0001",
+            "wiki-3755-0003",
+            "wiki-794-0001"
+          ]
+        },
+        {
+          "query_id": "q14",
+          "query": "What is the output of a lexical analyzer in a compiler?",
+          "expected_chunk_id": "wiki-3742-0002",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-3742-0002",
+            "wiki-3742-0005",
+            "wiki-3742-0003",
+            "wiki-3742-0004",
+            "wiki-3742-0001",
+            "wiki-7628-0003",
+            "wiki-3925-0002",
+            "wiki-7535-0003",
+            "wiki-7628-0001",
+            "wiki-6362-0001"
+          ]
+        },
+        {
+          "query_id": "q15",
+          "query": "How does a computer mouse control the cursor?",
+          "expected_chunk_id": "wiki-4690-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-4690-0001",
+            "wiki-4690-0004",
+            "wiki-4690-0002",
+            "wiki-4690-0005",
+            "wiki-4690-0003",
+            "wiki-4757-0001",
+            "wiki-508-0003",
+            "wiki-15901-0001",
+            "wiki-112-0002",
+            "wiki-112-0019"
+          ]
+        },
+        {
+          "query_id": "q16",
+          "query": "What is a microprocessor?",
+          "expected_chunk_id": "wiki-5760-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-5760-0001",
+            "wiki-17376-0001",
+            "wiki-17376-0002",
+            "wiki-5760-0002",
+            "wiki-17376-0012",
+            "wiki-17376-0010",
+            "wiki-13974-0001",
+            "wiki-112-0001",
+            "wiki-2957-0001",
+            "wiki-112-0003"
+          ]
+        },
+        {
+          "query_id": "q17",
+          "query": "What are some applications of computer-generated graphics?",
+          "expected_chunk_id": "wiki-6333-0001",
+          "rank": 2,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-6333-0002",
+            "wiki-6333-0001",
+            "wiki-6333-0003",
+            "wiki-9594-0001",
+            "wiki-9594-0006",
+            "wiki-8180-0001",
+            "wiki-17-0001",
+            "wiki-7111-0006",
+            "wiki-3620-0006",
+            "wiki-8610-0001"
+          ]
+        },
+        {
+          "query_id": "q18",
+          "query": "What is artificial intelligence in computing?",
+          "expected_chunk_id": "wiki-6360-0001",
+          "rank": 3,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-6360-0002",
+            "wiki-6360-0003",
+            "wiki-6360-0001",
+            "wiki-6360-0004",
+            "wiki-112-0001",
+            "wiki-110-0005",
+            "wiki-112-0002",
+            "wiki-112-0003",
+            "wiki-2957-0001",
+            "wiki-110-0001"
+          ]
+        },
+        {
+          "query_id": "q19",
+          "query": "Why do high-level programming languages require less knowledge of hardware?",
+          "expected_chunk_id": "wiki-6362-0002",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-6362-0002",
+            "wiki-112-0003",
+            "wiki-4645-0001",
+            "wiki-7628-0002",
+            "wiki-6362-0001",
+            "wiki-112-0008",
+            "wiki-17376-0002",
+            "wiki-6362-0003",
+            "wiki-7136-0026",
+            "wiki-112-0005"
+          ]
+        },
+        {
+          "query_id": "q20",
+          "query": "How many bits are usually in a byte?",
+          "expected_chunk_id": "wiki-14471-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-14471-0001",
+            "wiki-14471-0002",
+            "wiki-3755-0001",
+            "wiki-13163-0001",
+            "wiki-14471-0003",
+            "wiki-4904-0001",
+            "wiki-17376-0004",
+            "wiki-14470-0001",
+            "wiki-528-0003",
+            "wiki-3755-0002"
+          ]
+        }
+      ],
+      "median_search_ms": 1.3517499992303783
+    },
+    {
+      "ef_search": 100,
+      "hits_at_5": 20,
+      "hits_at_10": 20,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "queries": [
+        {
+          "query_id": "q01",
+          "query": "What do computer scientists study?",
+          "expected_chunk_id": "wiki-110-0001",
+          "rank": 2,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-110-0005",
+            "wiki-110-0001",
+            "wiki-110-0004",
+            "wiki-6361-0001",
+            "wiki-112-0003",
+            "wiki-112-0014",
+            "wiki-591-0012",
+            "wiki-110-0003",
+            "wiki-2957-0001",
+            "wiki-112-0002"
+          ]
+        },
+        {
+          "query_id": "q02",
+          "query": "What are the four main operations performed by a computer?",
+          "expected_chunk_id": "wiki-112-0002",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-112-0002",
+            "wiki-112-0014",
+            "wiki-5760-0001",
+            "wiki-112-0015",
+            "wiki-2957-0001",
+            "wiki-110-0005",
+            "wiki-112-0003",
+            "wiki-16971-0002",
+            "wiki-17376-0001",
+            "wiki-112-0001"
+          ]
+        },
+        {
+          "query_id": "q03",
+          "query": "What is the Internet and what kinds of networks does it connect?",
+          "expected_chunk_id": "wiki-362-0001",
+          "rank": 2,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-16976-0001",
+            "wiki-362-0001",
+            "wiki-17473-0001",
+            "wiki-112-0016",
+            "wiki-362-0002",
+            "wiki-17473-0004",
+            "wiki-794-0001",
+            "wiki-537-0001",
+            "wiki-17473-0002",
+            "wiki-7836-0001"
+          ]
+        },
+        {
+          "query_id": "q04",
+          "query": "How does a multitasking operating system let several programs run?",
+          "expected_chunk_id": "wiki-587-0002",
+          "rank": 2,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-13975-0001",
+            "wiki-587-0002",
+            "wiki-112-0015",
+            "wiki-13976-0001",
+            "wiki-13974-0001",
+            "wiki-587-0001",
+            "wiki-17376-0011",
+            "wiki-17376-0012",
+            "wiki-2957-0001",
+            "wiki-587-0003"
+          ]
+        },
+        {
+          "query_id": "q05",
+          "query": "How does a search engine find information on the web?",
+          "expected_chunk_id": "wiki-774-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-774-0001",
+            "wiki-774-0003",
+            "wiki-774-0002",
+            "wiki-774-0004",
+            "wiki-774-0005",
+            "wiki-924-0001",
+            "wiki-912-0002",
+            "wiki-908-0002",
+            "wiki-912-0001",
+            "wiki-905-0001"
+          ]
+        },
+        {
+          "query_id": "q06",
+          "query": "Who invented the World Wide Web and when?",
+          "expected_chunk_id": "wiki-905-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-905-0001",
+            "wiki-362-0001",
+            "wiki-3591-0001",
+            "wiki-112-0005",
+            "wiki-112-0006",
+            "wiki-12574-0001",
+            "wiki-912-0001",
+            "wiki-112-0007",
+            "wiki-17768-0002",
+            "wiki-3280-0010"
+          ]
+        },
+        {
+          "query_id": "q07",
+          "query": "What type of application allows users to read web pages?",
+          "expected_chunk_id": "wiki-912-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-912-0001",
+            "wiki-912-0002",
+            "wiki-908-0002",
+            "wiki-3427-0020",
+            "wiki-924-0001",
+            "wiki-3427-0024",
+            "wiki-905-0001",
+            "wiki-358-0001",
+            "wiki-3427-0034",
+            "wiki-3427-0025"
+          ]
+        },
+        {
+          "query_id": "q08",
+          "query": "What is computer software?",
+          "expected_chunk_id": "wiki-1987-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-1987-0001",
+            "wiki-1987-0003",
+            "wiki-1987-0002",
+            "wiki-2957-0001",
+            "wiki-112-0003",
+            "wiki-2957-0002",
+            "wiki-112-0014",
+            "wiki-112-0001",
+            "wiki-6361-0001",
+            "wiki-7111-0006"
+          ]
+        },
+        {
+          "query_id": "q09",
+          "query": "What is a computer program?",
+          "expected_chunk_id": "wiki-2957-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-2957-0001",
+            "wiki-112-0003",
+            "wiki-112-0001",
+            "wiki-6362-0001",
+            "wiki-1987-0001",
+            "wiki-6361-0001",
+            "wiki-112-0014",
+            "wiki-620-0001",
+            "wiki-1987-0003",
+            "wiki-2957-0002"
+          ]
+        },
+        {
+          "query_id": "q10",
+          "query": "What does metadata mean?",
+          "expected_chunk_id": "wiki-2958-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-2958-0001",
+            "wiki-3755-0001",
+            "wiki-3609-0001",
+            "wiki-17473-0002",
+            "wiki-7390-0001",
+            "wiki-1937-0001",
+            "wiki-3032-0001",
+            "wiki-7109-0001",
+            "wiki-217-0003",
+            "wiki-3755-0002"
+          ]
+        },
+        {
+          "query_id": "q11",
+          "query": "What is HTML used for?",
+          "expected_chunk_id": "wiki-3032-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-3032-0001",
+            "wiki-3032-0002",
+            "wiki-3427-0018",
+            "wiki-3427-0019",
+            "wiki-445-0001",
+            "wiki-912-0002",
+            "wiki-3427-0025",
+            "wiki-905-0001",
+            "wiki-924-0001",
+            "wiki-912-0001"
+          ]
+        },
+        {
+          "query_id": "q12",
+          "query": "What makes the Linux kernel free software?",
+          "expected_chunk_id": "wiki-3620-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-3620-0001",
+            "wiki-3620-0009",
+            "wiki-3620-0002",
+            "wiki-7890-0001",
+            "wiki-3620-0003",
+            "wiki-3620-0010",
+            "wiki-3620-0008",
+            "wiki-3620-0004",
+            "wiki-4822-0003",
+            "wiki-8434-0001"
+          ]
+        },
+        {
+          "query_id": "q13",
+          "query": "What is the difference between downloading and uploading?",
+          "expected_chunk_id": "wiki-3625-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-3625-0001",
+            "wiki-16976-0001",
+            "wiki-3755-0002",
+            "wiki-794-0002",
+            "wiki-8676-0001",
+            "wiki-3427-0027",
+            "wiki-3741-0001",
+            "wiki-17473-0001",
+            "wiki-3755-0003",
+            "wiki-794-0001"
+          ]
+        },
+        {
+          "query_id": "q14",
+          "query": "What is the output of a lexical analyzer in a compiler?",
+          "expected_chunk_id": "wiki-3742-0002",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-3742-0002",
+            "wiki-3742-0005",
+            "wiki-3742-0003",
+            "wiki-3742-0004",
+            "wiki-3742-0001",
+            "wiki-7628-0003",
+            "wiki-3925-0002",
+            "wiki-7535-0003",
+            "wiki-7628-0001",
+            "wiki-6362-0001"
+          ]
+        },
+        {
+          "query_id": "q15",
+          "query": "How does a computer mouse control the cursor?",
+          "expected_chunk_id": "wiki-4690-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-4690-0001",
+            "wiki-4690-0004",
+            "wiki-4690-0002",
+            "wiki-4690-0005",
+            "wiki-4690-0003",
+            "wiki-4757-0001",
+            "wiki-508-0003",
+            "wiki-15901-0001",
+            "wiki-112-0002",
+            "wiki-112-0019"
+          ]
+        },
+        {
+          "query_id": "q16",
+          "query": "What is a microprocessor?",
+          "expected_chunk_id": "wiki-5760-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-5760-0001",
+            "wiki-17376-0001",
+            "wiki-17376-0002",
+            "wiki-5760-0002",
+            "wiki-17376-0012",
+            "wiki-17376-0010",
+            "wiki-13974-0001",
+            "wiki-112-0001",
+            "wiki-2957-0001",
+            "wiki-112-0003"
+          ]
+        },
+        {
+          "query_id": "q17",
+          "query": "What are some applications of computer-generated graphics?",
+          "expected_chunk_id": "wiki-6333-0001",
+          "rank": 2,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-6333-0002",
+            "wiki-6333-0001",
+            "wiki-6333-0003",
+            "wiki-9594-0001",
+            "wiki-9594-0006",
+            "wiki-8180-0001",
+            "wiki-17-0001",
+            "wiki-7111-0006",
+            "wiki-3620-0006",
+            "wiki-8610-0001"
+          ]
+        },
+        {
+          "query_id": "q18",
+          "query": "What is artificial intelligence in computing?",
+          "expected_chunk_id": "wiki-6360-0001",
+          "rank": 3,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-6360-0002",
+            "wiki-6360-0003",
+            "wiki-6360-0001",
+            "wiki-6360-0004",
+            "wiki-112-0001",
+            "wiki-110-0005",
+            "wiki-112-0002",
+            "wiki-112-0003",
+            "wiki-2957-0001",
+            "wiki-110-0001"
+          ]
+        },
+        {
+          "query_id": "q19",
+          "query": "Why do high-level programming languages require less knowledge of hardware?",
+          "expected_chunk_id": "wiki-6362-0002",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-6362-0002",
+            "wiki-112-0003",
+            "wiki-4645-0001",
+            "wiki-7628-0002",
+            "wiki-6362-0001",
+            "wiki-112-0008",
+            "wiki-17376-0002",
+            "wiki-6362-0003",
+            "wiki-7136-0026",
+            "wiki-112-0005"
+          ]
+        },
+        {
+          "query_id": "q20",
+          "query": "How many bits are usually in a byte?",
+          "expected_chunk_id": "wiki-14471-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-14471-0001",
+            "wiki-14471-0002",
+            "wiki-3755-0001",
+            "wiki-13163-0001",
+            "wiki-14471-0003",
+            "wiki-4904-0001",
+            "wiki-17376-0004",
+            "wiki-14470-0001",
+            "wiki-528-0003",
+            "wiki-3755-0002"
+          ]
+        }
+      ],
+      "median_search_ms": 1.1131999981444096
+    },
+    {
+      "ef_search": 200,
+      "hits_at_5": 20,
+      "hits_at_10": 20,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "queries": [
+        {
+          "query_id": "q01",
+          "query": "What do computer scientists study?",
+          "expected_chunk_id": "wiki-110-0001",
+          "rank": 2,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-110-0005",
+            "wiki-110-0001",
+            "wiki-110-0004",
+            "wiki-6361-0001",
+            "wiki-112-0003",
+            "wiki-112-0014",
+            "wiki-591-0012",
+            "wiki-110-0003",
+            "wiki-2957-0001",
+            "wiki-112-0002"
+          ]
+        },
+        {
+          "query_id": "q02",
+          "query": "What are the four main operations performed by a computer?",
+          "expected_chunk_id": "wiki-112-0002",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-112-0002",
+            "wiki-112-0014",
+            "wiki-5760-0001",
+            "wiki-112-0015",
+            "wiki-2957-0001",
+            "wiki-110-0005",
+            "wiki-112-0003",
+            "wiki-16971-0002",
+            "wiki-17376-0001",
+            "wiki-112-0001"
+          ]
+        },
+        {
+          "query_id": "q03",
+          "query": "What is the Internet and what kinds of networks does it connect?",
+          "expected_chunk_id": "wiki-362-0001",
+          "rank": 2,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-16976-0001",
+            "wiki-362-0001",
+            "wiki-17473-0001",
+            "wiki-112-0016",
+            "wiki-362-0002",
+            "wiki-17473-0004",
+            "wiki-794-0001",
+            "wiki-537-0001",
+            "wiki-17473-0002",
+            "wiki-7836-0001"
+          ]
+        },
+        {
+          "query_id": "q04",
+          "query": "How does a multitasking operating system let several programs run?",
+          "expected_chunk_id": "wiki-587-0002",
+          "rank": 2,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-13975-0001",
+            "wiki-587-0002",
+            "wiki-112-0015",
+            "wiki-13976-0001",
+            "wiki-13974-0001",
+            "wiki-587-0001",
+            "wiki-17376-0011",
+            "wiki-17376-0012",
+            "wiki-2957-0001",
+            "wiki-587-0003"
+          ]
+        },
+        {
+          "query_id": "q05",
+          "query": "How does a search engine find information on the web?",
+          "expected_chunk_id": "wiki-774-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-774-0001",
+            "wiki-774-0003",
+            "wiki-774-0002",
+            "wiki-774-0004",
+            "wiki-774-0005",
+            "wiki-924-0001",
+            "wiki-912-0002",
+            "wiki-908-0002",
+            "wiki-912-0001",
+            "wiki-905-0001"
+          ]
+        },
+        {
+          "query_id": "q06",
+          "query": "Who invented the World Wide Web and when?",
+          "expected_chunk_id": "wiki-905-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-905-0001",
+            "wiki-362-0001",
+            "wiki-3591-0001",
+            "wiki-112-0005",
+            "wiki-112-0006",
+            "wiki-12574-0001",
+            "wiki-912-0001",
+            "wiki-112-0007",
+            "wiki-17768-0002",
+            "wiki-3280-0010"
+          ]
+        },
+        {
+          "query_id": "q07",
+          "query": "What type of application allows users to read web pages?",
+          "expected_chunk_id": "wiki-912-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-912-0001",
+            "wiki-912-0002",
+            "wiki-908-0002",
+            "wiki-3427-0020",
+            "wiki-924-0001",
+            "wiki-3427-0024",
+            "wiki-905-0001",
+            "wiki-358-0001",
+            "wiki-3427-0034",
+            "wiki-3427-0025"
+          ]
+        },
+        {
+          "query_id": "q08",
+          "query": "What is computer software?",
+          "expected_chunk_id": "wiki-1987-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-1987-0001",
+            "wiki-1987-0003",
+            "wiki-1987-0002",
+            "wiki-2957-0001",
+            "wiki-112-0003",
+            "wiki-2957-0002",
+            "wiki-112-0014",
+            "wiki-112-0001",
+            "wiki-6361-0001",
+            "wiki-7111-0006"
+          ]
+        },
+        {
+          "query_id": "q09",
+          "query": "What is a computer program?",
+          "expected_chunk_id": "wiki-2957-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-2957-0001",
+            "wiki-112-0003",
+            "wiki-112-0001",
+            "wiki-6362-0001",
+            "wiki-1987-0001",
+            "wiki-6361-0001",
+            "wiki-112-0014",
+            "wiki-620-0001",
+            "wiki-1987-0003",
+            "wiki-2957-0002"
+          ]
+        },
+        {
+          "query_id": "q10",
+          "query": "What does metadata mean?",
+          "expected_chunk_id": "wiki-2958-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-2958-0001",
+            "wiki-3755-0001",
+            "wiki-3609-0001",
+            "wiki-17473-0002",
+            "wiki-7390-0001",
+            "wiki-1937-0001",
+            "wiki-3032-0001",
+            "wiki-7109-0001",
+            "wiki-217-0003",
+            "wiki-3755-0002"
+          ]
+        },
+        {
+          "query_id": "q11",
+          "query": "What is HTML used for?",
+          "expected_chunk_id": "wiki-3032-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-3032-0001",
+            "wiki-3032-0002",
+            "wiki-3427-0018",
+            "wiki-3427-0019",
+            "wiki-445-0001",
+            "wiki-912-0002",
+            "wiki-3427-0025",
+            "wiki-905-0001",
+            "wiki-924-0001",
+            "wiki-912-0001"
+          ]
+        },
+        {
+          "query_id": "q12",
+          "query": "What makes the Linux kernel free software?",
+          "expected_chunk_id": "wiki-3620-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-3620-0001",
+            "wiki-3620-0009",
+            "wiki-3620-0002",
+            "wiki-7890-0001",
+            "wiki-3620-0003",
+            "wiki-3620-0010",
+            "wiki-3620-0008",
+            "wiki-3620-0004",
+            "wiki-4822-0003",
+            "wiki-8434-0001"
+          ]
+        },
+        {
+          "query_id": "q13",
+          "query": "What is the difference between downloading and uploading?",
+          "expected_chunk_id": "wiki-3625-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-3625-0001",
+            "wiki-16976-0001",
+            "wiki-3755-0002",
+            "wiki-794-0002",
+            "wiki-8676-0001",
+            "wiki-3427-0027",
+            "wiki-3741-0001",
+            "wiki-17473-0001",
+            "wiki-3755-0003",
+            "wiki-794-0001"
+          ]
+        },
+        {
+          "query_id": "q14",
+          "query": "What is the output of a lexical analyzer in a compiler?",
+          "expected_chunk_id": "wiki-3742-0002",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-3742-0002",
+            "wiki-3742-0005",
+            "wiki-3742-0003",
+            "wiki-3742-0004",
+            "wiki-3742-0001",
+            "wiki-7628-0003",
+            "wiki-3925-0002",
+            "wiki-7535-0003",
+            "wiki-7628-0001",
+            "wiki-6362-0001"
+          ]
+        },
+        {
+          "query_id": "q15",
+          "query": "How does a computer mouse control the cursor?",
+          "expected_chunk_id": "wiki-4690-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-4690-0001",
+            "wiki-4690-0004",
+            "wiki-4690-0002",
+            "wiki-4690-0005",
+            "wiki-4690-0003",
+            "wiki-4757-0001",
+            "wiki-508-0003",
+            "wiki-15901-0001",
+            "wiki-112-0002",
+            "wiki-112-0019"
+          ]
+        },
+        {
+          "query_id": "q16",
+          "query": "What is a microprocessor?",
+          "expected_chunk_id": "wiki-5760-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-5760-0001",
+            "wiki-17376-0001",
+            "wiki-17376-0002",
+            "wiki-5760-0002",
+            "wiki-17376-0012",
+            "wiki-17376-0010",
+            "wiki-13974-0001",
+            "wiki-112-0001",
+            "wiki-2957-0001",
+            "wiki-112-0003"
+          ]
+        },
+        {
+          "query_id": "q17",
+          "query": "What are some applications of computer-generated graphics?",
+          "expected_chunk_id": "wiki-6333-0001",
+          "rank": 2,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-6333-0002",
+            "wiki-6333-0001",
+            "wiki-6333-0003",
+            "wiki-9594-0001",
+            "wiki-9594-0006",
+            "wiki-8180-0001",
+            "wiki-17-0001",
+            "wiki-7111-0006",
+            "wiki-3620-0006",
+            "wiki-8610-0001"
+          ]
+        },
+        {
+          "query_id": "q18",
+          "query": "What is artificial intelligence in computing?",
+          "expected_chunk_id": "wiki-6360-0001",
+          "rank": 3,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-6360-0002",
+            "wiki-6360-0003",
+            "wiki-6360-0001",
+            "wiki-6360-0004",
+            "wiki-112-0001",
+            "wiki-110-0005",
+            "wiki-112-0002",
+            "wiki-112-0003",
+            "wiki-2957-0001",
+            "wiki-110-0001"
+          ]
+        },
+        {
+          "query_id": "q19",
+          "query": "Why do high-level programming languages require less knowledge of hardware?",
+          "expected_chunk_id": "wiki-6362-0002",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-6362-0002",
+            "wiki-112-0003",
+            "wiki-4645-0001",
+            "wiki-7628-0002",
+            "wiki-6362-0001",
+            "wiki-112-0008",
+            "wiki-17376-0002",
+            "wiki-6362-0003",
+            "wiki-7136-0026",
+            "wiki-112-0005"
+          ]
+        },
+        {
+          "query_id": "q20",
+          "query": "How many bits are usually in a byte?",
+          "expected_chunk_id": "wiki-14471-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-14471-0001",
+            "wiki-14471-0002",
+            "wiki-3755-0001",
+            "wiki-13163-0001",
+            "wiki-14471-0003",
+            "wiki-4904-0001",
+            "wiki-17376-0004",
+            "wiki-14470-0001",
+            "wiki-528-0003",
+            "wiki-3755-0002"
+          ]
+        }
+      ],
+      "median_search_ms": 1.3538500006688992
+    },
+    {
+      "ef_search": 400,
+      "hits_at_5": 20,
+      "hits_at_10": 20,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "queries": [
+        {
+          "query_id": "q01",
+          "query": "What do computer scientists study?",
+          "expected_chunk_id": "wiki-110-0001",
+          "rank": 2,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-110-0005",
+            "wiki-110-0001",
+            "wiki-110-0004",
+            "wiki-6361-0001",
+            "wiki-112-0003",
+            "wiki-112-0014",
+            "wiki-591-0012",
+            "wiki-110-0003",
+            "wiki-2957-0001",
+            "wiki-112-0002"
+          ]
+        },
+        {
+          "query_id": "q02",
+          "query": "What are the four main operations performed by a computer?",
+          "expected_chunk_id": "wiki-112-0002",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-112-0002",
+            "wiki-112-0014",
+            "wiki-5760-0001",
+            "wiki-112-0015",
+            "wiki-2957-0001",
+            "wiki-110-0005",
+            "wiki-112-0003",
+            "wiki-16971-0002",
+            "wiki-17376-0001",
+            "wiki-112-0001"
+          ]
+        },
+        {
+          "query_id": "q03",
+          "query": "What is the Internet and what kinds of networks does it connect?",
+          "expected_chunk_id": "wiki-362-0001",
+          "rank": 2,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-16976-0001",
+            "wiki-362-0001",
+            "wiki-17473-0001",
+            "wiki-112-0016",
+            "wiki-362-0002",
+            "wiki-17473-0004",
+            "wiki-794-0001",
+            "wiki-537-0001",
+            "wiki-17473-0002",
+            "wiki-7836-0001"
+          ]
+        },
+        {
+          "query_id": "q04",
+          "query": "How does a multitasking operating system let several programs run?",
+          "expected_chunk_id": "wiki-587-0002",
+          "rank": 2,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-13975-0001",
+            "wiki-587-0002",
+            "wiki-112-0015",
+            "wiki-13976-0001",
+            "wiki-13974-0001",
+            "wiki-587-0001",
+            "wiki-17376-0011",
+            "wiki-17376-0012",
+            "wiki-2957-0001",
+            "wiki-587-0003"
+          ]
+        },
+        {
+          "query_id": "q05",
+          "query": "How does a search engine find information on the web?",
+          "expected_chunk_id": "wiki-774-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-774-0001",
+            "wiki-774-0003",
+            "wiki-774-0002",
+            "wiki-774-0004",
+            "wiki-774-0005",
+            "wiki-924-0001",
+            "wiki-912-0002",
+            "wiki-908-0002",
+            "wiki-912-0001",
+            "wiki-905-0001"
+          ]
+        },
+        {
+          "query_id": "q06",
+          "query": "Who invented the World Wide Web and when?",
+          "expected_chunk_id": "wiki-905-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-905-0001",
+            "wiki-362-0001",
+            "wiki-3591-0001",
+            "wiki-112-0005",
+            "wiki-112-0006",
+            "wiki-12574-0001",
+            "wiki-912-0001",
+            "wiki-112-0007",
+            "wiki-17768-0002",
+            "wiki-3280-0010"
+          ]
+        },
+        {
+          "query_id": "q07",
+          "query": "What type of application allows users to read web pages?",
+          "expected_chunk_id": "wiki-912-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-912-0001",
+            "wiki-912-0002",
+            "wiki-908-0002",
+            "wiki-3427-0020",
+            "wiki-924-0001",
+            "wiki-3427-0024",
+            "wiki-905-0001",
+            "wiki-358-0001",
+            "wiki-3427-0034",
+            "wiki-3427-0025"
+          ]
+        },
+        {
+          "query_id": "q08",
+          "query": "What is computer software?",
+          "expected_chunk_id": "wiki-1987-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-1987-0001",
+            "wiki-1987-0003",
+            "wiki-1987-0002",
+            "wiki-2957-0001",
+            "wiki-112-0003",
+            "wiki-2957-0002",
+            "wiki-112-0014",
+            "wiki-112-0001",
+            "wiki-6361-0001",
+            "wiki-7111-0006"
+          ]
+        },
+        {
+          "query_id": "q09",
+          "query": "What is a computer program?",
+          "expected_chunk_id": "wiki-2957-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-2957-0001",
+            "wiki-112-0003",
+            "wiki-112-0001",
+            "wiki-6362-0001",
+            "wiki-1987-0001",
+            "wiki-6361-0001",
+            "wiki-112-0014",
+            "wiki-620-0001",
+            "wiki-1987-0003",
+            "wiki-2957-0002"
+          ]
+        },
+        {
+          "query_id": "q10",
+          "query": "What does metadata mean?",
+          "expected_chunk_id": "wiki-2958-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-2958-0001",
+            "wiki-3755-0001",
+            "wiki-3609-0001",
+            "wiki-17473-0002",
+            "wiki-7390-0001",
+            "wiki-1937-0001",
+            "wiki-3032-0001",
+            "wiki-7109-0001",
+            "wiki-217-0003",
+            "wiki-3755-0002"
+          ]
+        },
+        {
+          "query_id": "q11",
+          "query": "What is HTML used for?",
+          "expected_chunk_id": "wiki-3032-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-3032-0001",
+            "wiki-3032-0002",
+            "wiki-3427-0018",
+            "wiki-3427-0019",
+            "wiki-445-0001",
+            "wiki-912-0002",
+            "wiki-3427-0025",
+            "wiki-905-0001",
+            "wiki-924-0001",
+            "wiki-912-0001"
+          ]
+        },
+        {
+          "query_id": "q12",
+          "query": "What makes the Linux kernel free software?",
+          "expected_chunk_id": "wiki-3620-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-3620-0001",
+            "wiki-3620-0009",
+            "wiki-3620-0002",
+            "wiki-7890-0001",
+            "wiki-3620-0003",
+            "wiki-3620-0010",
+            "wiki-3620-0008",
+            "wiki-3620-0004",
+            "wiki-4822-0003",
+            "wiki-8434-0001"
+          ]
+        },
+        {
+          "query_id": "q13",
+          "query": "What is the difference between downloading and uploading?",
+          "expected_chunk_id": "wiki-3625-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-3625-0001",
+            "wiki-16976-0001",
+            "wiki-3755-0002",
+            "wiki-794-0002",
+            "wiki-8676-0001",
+            "wiki-3427-0027",
+            "wiki-3741-0001",
+            "wiki-17473-0001",
+            "wiki-3755-0003",
+            "wiki-794-0001"
+          ]
+        },
+        {
+          "query_id": "q14",
+          "query": "What is the output of a lexical analyzer in a compiler?",
+          "expected_chunk_id": "wiki-3742-0002",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-3742-0002",
+            "wiki-3742-0005",
+            "wiki-3742-0003",
+            "wiki-3742-0004",
+            "wiki-3742-0001",
+            "wiki-7628-0003",
+            "wiki-3925-0002",
+            "wiki-7535-0003",
+            "wiki-7628-0001",
+            "wiki-6362-0001"
+          ]
+        },
+        {
+          "query_id": "q15",
+          "query": "How does a computer mouse control the cursor?",
+          "expected_chunk_id": "wiki-4690-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-4690-0001",
+            "wiki-4690-0004",
+            "wiki-4690-0002",
+            "wiki-4690-0005",
+            "wiki-4690-0003",
+            "wiki-4757-0001",
+            "wiki-508-0003",
+            "wiki-15901-0001",
+            "wiki-112-0002",
+            "wiki-112-0019"
+          ]
+        },
+        {
+          "query_id": "q16",
+          "query": "What is a microprocessor?",
+          "expected_chunk_id": "wiki-5760-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-5760-0001",
+            "wiki-17376-0001",
+            "wiki-17376-0002",
+            "wiki-5760-0002",
+            "wiki-17376-0012",
+            "wiki-17376-0010",
+            "wiki-13974-0001",
+            "wiki-112-0001",
+            "wiki-2957-0001",
+            "wiki-112-0003"
+          ]
+        },
+        {
+          "query_id": "q17",
+          "query": "What are some applications of computer-generated graphics?",
+          "expected_chunk_id": "wiki-6333-0001",
+          "rank": 2,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-6333-0002",
+            "wiki-6333-0001",
+            "wiki-6333-0003",
+            "wiki-9594-0001",
+            "wiki-9594-0006",
+            "wiki-8180-0001",
+            "wiki-17-0001",
+            "wiki-7111-0006",
+            "wiki-3620-0006",
+            "wiki-8610-0001"
+          ]
+        },
+        {
+          "query_id": "q18",
+          "query": "What is artificial intelligence in computing?",
+          "expected_chunk_id": "wiki-6360-0001",
+          "rank": 3,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-6360-0002",
+            "wiki-6360-0003",
+            "wiki-6360-0001",
+            "wiki-6360-0004",
+            "wiki-112-0001",
+            "wiki-110-0005",
+            "wiki-112-0002",
+            "wiki-112-0003",
+            "wiki-2957-0001",
+            "wiki-110-0001"
+          ]
+        },
+        {
+          "query_id": "q19",
+          "query": "Why do high-level programming languages require less knowledge of hardware?",
+          "expected_chunk_id": "wiki-6362-0002",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-6362-0002",
+            "wiki-112-0003",
+            "wiki-4645-0001",
+            "wiki-7628-0002",
+            "wiki-6362-0001",
+            "wiki-112-0008",
+            "wiki-17376-0002",
+            "wiki-6362-0003",
+            "wiki-7136-0026",
+            "wiki-112-0005"
+          ]
+        },
+        {
+          "query_id": "q20",
+          "query": "How many bits are usually in a byte?",
+          "expected_chunk_id": "wiki-14471-0001",
+          "rank": 1,
+          "hit_at_5": true,
+          "hit_at_10": true,
+          "retrieved_ids": [
+            "wiki-14471-0001",
+            "wiki-14471-0002",
+            "wiki-3755-0001",
+            "wiki-13163-0001",
+            "wiki-14471-0003",
+            "wiki-4904-0001",
+            "wiki-17376-0004",
+            "wiki-14470-0001",
+            "wiki-528-0003",
+            "wiki-3755-0002"
+          ]
+        }
+      ],
+      "median_search_ms": 1.5048000004753703
+    }
+  ],
+  "exact_cosine": {
+    "hits_at_5": 20,
+    "hits_at_10": 20,
+    "recall_at_5": 1.0,
+    "recall_at_10": 1.0,
+    "queries": [
+      {
+        "query_id": "q01",
+        "query": "What do computer scientists study?",
+        "expected_chunk_id": "wiki-110-0001",
+        "rank": 2,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "retrieved_ids": [
+          "wiki-110-0005",
+          "wiki-110-0001",
+          "wiki-110-0004",
+          "wiki-6361-0001",
+          "wiki-112-0003",
+          "wiki-112-0014",
+          "wiki-591-0012",
+          "wiki-110-0003",
+          "wiki-2957-0001",
+          "wiki-112-0002"
+        ]
+      },
+      {
+        "query_id": "q02",
+        "query": "What are the four main operations performed by a computer?",
+        "expected_chunk_id": "wiki-112-0002",
+        "rank": 1,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "retrieved_ids": [
+          "wiki-112-0002",
+          "wiki-112-0014",
+          "wiki-5760-0001",
+          "wiki-112-0015",
+          "wiki-2957-0001",
+          "wiki-110-0005",
+          "wiki-112-0003",
+          "wiki-16971-0002",
+          "wiki-17376-0001",
+          "wiki-112-0001"
+        ]
+      },
+      {
+        "query_id": "q03",
+        "query": "What is the Internet and what kinds of networks does it connect?",
+        "expected_chunk_id": "wiki-362-0001",
+        "rank": 2,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "retrieved_ids": [
+          "wiki-16976-0001",
+          "wiki-362-0001",
+          "wiki-17473-0001",
+          "wiki-112-0016",
+          "wiki-362-0002",
+          "wiki-17473-0004",
+          "wiki-794-0001",
+          "wiki-537-0001",
+          "wiki-17473-0002",
+          "wiki-7836-0001"
+        ]
+      },
+      {
+        "query_id": "q04",
+        "query": "How does a multitasking operating system let several programs run?",
+        "expected_chunk_id": "wiki-587-0002",
+        "rank": 2,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "retrieved_ids": [
+          "wiki-13975-0001",
+          "wiki-587-0002",
+          "wiki-112-0015",
+          "wiki-13976-0001",
+          "wiki-13974-0001",
+          "wiki-587-0001",
+          "wiki-17376-0011",
+          "wiki-17376-0012",
+          "wiki-2957-0001",
+          "wiki-587-0003"
+        ]
+      },
+      {
+        "query_id": "q05",
+        "query": "How does a search engine find information on the web?",
+        "expected_chunk_id": "wiki-774-0001",
+        "rank": 1,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "retrieved_ids": [
+          "wiki-774-0001",
+          "wiki-774-0003",
+          "wiki-774-0002",
+          "wiki-774-0004",
+          "wiki-774-0005",
+          "wiki-924-0001",
+          "wiki-912-0002",
+          "wiki-908-0002",
+          "wiki-912-0001",
+          "wiki-905-0001"
+        ]
+      },
+      {
+        "query_id": "q06",
+        "query": "Who invented the World Wide Web and when?",
+        "expected_chunk_id": "wiki-905-0001",
+        "rank": 1,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "retrieved_ids": [
+          "wiki-905-0001",
+          "wiki-362-0001",
+          "wiki-3591-0001",
+          "wiki-112-0005",
+          "wiki-112-0006",
+          "wiki-12574-0001",
+          "wiki-912-0001",
+          "wiki-112-0007",
+          "wiki-17768-0002",
+          "wiki-3280-0010"
+        ]
+      },
+      {
+        "query_id": "q07",
+        "query": "What type of application allows users to read web pages?",
+        "expected_chunk_id": "wiki-912-0001",
+        "rank": 1,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "retrieved_ids": [
+          "wiki-912-0001",
+          "wiki-912-0002",
+          "wiki-908-0002",
+          "wiki-3427-0020",
+          "wiki-924-0001",
+          "wiki-3427-0024",
+          "wiki-905-0001",
+          "wiki-358-0001",
+          "wiki-3427-0034",
+          "wiki-3427-0025"
+        ]
+      },
+      {
+        "query_id": "q08",
+        "query": "What is computer software?",
+        "expected_chunk_id": "wiki-1987-0001",
+        "rank": 1,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "retrieved_ids": [
+          "wiki-1987-0001",
+          "wiki-1987-0003",
+          "wiki-1987-0002",
+          "wiki-2957-0001",
+          "wiki-112-0003",
+          "wiki-2957-0002",
+          "wiki-112-0014",
+          "wiki-112-0001",
+          "wiki-6361-0001",
+          "wiki-7111-0006"
+        ]
+      },
+      {
+        "query_id": "q09",
+        "query": "What is a computer program?",
+        "expected_chunk_id": "wiki-2957-0001",
+        "rank": 1,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "retrieved_ids": [
+          "wiki-2957-0001",
+          "wiki-112-0003",
+          "wiki-112-0001",
+          "wiki-6362-0001",
+          "wiki-1987-0001",
+          "wiki-6361-0001",
+          "wiki-112-0014",
+          "wiki-620-0001",
+          "wiki-1987-0003",
+          "wiki-2957-0002"
+        ]
+      },
+      {
+        "query_id": "q10",
+        "query": "What does metadata mean?",
+        "expected_chunk_id": "wiki-2958-0001",
+        "rank": 1,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "retrieved_ids": [
+          "wiki-2958-0001",
+          "wiki-3755-0001",
+          "wiki-3609-0001",
+          "wiki-17473-0002",
+          "wiki-7390-0001",
+          "wiki-1937-0001",
+          "wiki-3032-0001",
+          "wiki-7109-0001",
+          "wiki-217-0003",
+          "wiki-3755-0002"
+        ]
+      },
+      {
+        "query_id": "q11",
+        "query": "What is HTML used for?",
+        "expected_chunk_id": "wiki-3032-0001",
+        "rank": 1,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "retrieved_ids": [
+          "wiki-3032-0001",
+          "wiki-3032-0002",
+          "wiki-3427-0018",
+          "wiki-3427-0019",
+          "wiki-445-0001",
+          "wiki-912-0002",
+          "wiki-3427-0025",
+          "wiki-905-0001",
+          "wiki-924-0001",
+          "wiki-912-0001"
+        ]
+      },
+      {
+        "query_id": "q12",
+        "query": "What makes the Linux kernel free software?",
+        "expected_chunk_id": "wiki-3620-0001",
+        "rank": 1,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "retrieved_ids": [
+          "wiki-3620-0001",
+          "wiki-3620-0009",
+          "wiki-3620-0002",
+          "wiki-7890-0001",
+          "wiki-3620-0003",
+          "wiki-3620-0010",
+          "wiki-3620-0008",
+          "wiki-3620-0004",
+          "wiki-4822-0003",
+          "wiki-8434-0001"
+        ]
+      },
+      {
+        "query_id": "q13",
+        "query": "What is the difference between downloading and uploading?",
+        "expected_chunk_id": "wiki-3625-0001",
+        "rank": 1,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "retrieved_ids": [
+          "wiki-3625-0001",
+          "wiki-16976-0001",
+          "wiki-3755-0002",
+          "wiki-794-0002",
+          "wiki-8676-0001",
+          "wiki-3427-0027",
+          "wiki-3741-0001",
+          "wiki-17473-0001",
+          "wiki-3755-0003",
+          "wiki-794-0001"
+        ]
+      },
+      {
+        "query_id": "q14",
+        "query": "What is the output of a lexical analyzer in a compiler?",
+        "expected_chunk_id": "wiki-3742-0002",
+        "rank": 1,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "retrieved_ids": [
+          "wiki-3742-0002",
+          "wiki-3742-0005",
+          "wiki-3742-0003",
+          "wiki-3742-0004",
+          "wiki-3742-0001",
+          "wiki-7628-0003",
+          "wiki-3925-0002",
+          "wiki-7535-0003",
+          "wiki-7628-0001",
+          "wiki-6362-0001"
+        ]
+      },
+      {
+        "query_id": "q15",
+        "query": "How does a computer mouse control the cursor?",
+        "expected_chunk_id": "wiki-4690-0001",
+        "rank": 1,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "retrieved_ids": [
+          "wiki-4690-0001",
+          "wiki-4690-0004",
+          "wiki-4690-0002",
+          "wiki-4690-0005",
+          "wiki-4690-0003",
+          "wiki-4757-0001",
+          "wiki-508-0003",
+          "wiki-15901-0001",
+          "wiki-112-0002",
+          "wiki-112-0019"
+        ]
+      },
+      {
+        "query_id": "q16",
+        "query": "What is a microprocessor?",
+        "expected_chunk_id": "wiki-5760-0001",
+        "rank": 1,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "retrieved_ids": [
+          "wiki-5760-0001",
+          "wiki-17376-0001",
+          "wiki-17376-0002",
+          "wiki-5760-0002",
+          "wiki-17376-0012",
+          "wiki-17376-0010",
+          "wiki-13974-0001",
+          "wiki-112-0001",
+          "wiki-2957-0001",
+          "wiki-112-0003"
+        ]
+      },
+      {
+        "query_id": "q17",
+        "query": "What are some applications of computer-generated graphics?",
+        "expected_chunk_id": "wiki-6333-0001",
+        "rank": 2,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "retrieved_ids": [
+          "wiki-6333-0002",
+          "wiki-6333-0001",
+          "wiki-6333-0003",
+          "wiki-9594-0001",
+          "wiki-9594-0006",
+          "wiki-8180-0001",
+          "wiki-17-0001",
+          "wiki-7111-0006",
+          "wiki-3620-0006",
+          "wiki-8610-0001"
+        ]
+      },
+      {
+        "query_id": "q18",
+        "query": "What is artificial intelligence in computing?",
+        "expected_chunk_id": "wiki-6360-0001",
+        "rank": 3,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "retrieved_ids": [
+          "wiki-6360-0002",
+          "wiki-6360-0003",
+          "wiki-6360-0001",
+          "wiki-6360-0004",
+          "wiki-112-0001",
+          "wiki-110-0005",
+          "wiki-112-0002",
+          "wiki-112-0003",
+          "wiki-2957-0001",
+          "wiki-110-0001"
+        ]
+      },
+      {
+        "query_id": "q19",
+        "query": "Why do high-level programming languages require less knowledge of hardware?",
+        "expected_chunk_id": "wiki-6362-0002",
+        "rank": 1,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "retrieved_ids": [
+          "wiki-6362-0002",
+          "wiki-112-0003",
+          "wiki-4645-0001",
+          "wiki-7628-0002",
+          "wiki-6362-0001",
+          "wiki-112-0008",
+          "wiki-17376-0002",
+          "wiki-6362-0003",
+          "wiki-7136-0026",
+          "wiki-112-0005"
+        ]
+      },
+      {
+        "query_id": "q20",
+        "query": "How many bits are usually in a byte?",
+        "expected_chunk_id": "wiki-14471-0001",
+        "rank": 1,
+        "hit_at_5": true,
+        "hit_at_10": true,
+        "retrieved_ids": [
+          "wiki-14471-0001",
+          "wiki-14471-0002",
+          "wiki-3755-0001",
+          "wiki-13163-0001",
+          "wiki-14471-0003",
+          "wiki-4904-0001",
+          "wiki-17376-0004",
+          "wiki-14470-0001",
+          "wiki-528-0003",
+          "wiki-3755-0002"
+        ]
+      }
+    ]
+  }
+}
