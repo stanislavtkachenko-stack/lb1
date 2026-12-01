@@ -2,3 +2,6 @@
 chromadb
 sentence-transformers
 datasets
+transformers>=4.37
+torch
+safetensors
