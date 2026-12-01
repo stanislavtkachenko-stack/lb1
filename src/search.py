@@ -16,7 +16,8 @@ DEMO_IDS = ("q04", "q08", "q11", "q14", "q20")
 def open_collection():
     if not (DB_PATH / "chroma.sqlite3").is_file():
         raise SystemExit("Run python src/build_index.py first.")
-    client = chromadb.PersistentClient(path=str(DB_PATH))
+    client = chromadb.PersistentClient(
+        path=str(DB_PATH), settings=chromadb.config.Settings(anonymized_telemetry=False))
     collection = client.get_collection(COLLECTION_NAME, embedding_function=None)
     metadata = collection.metadata or {}
     if (metadata.get("embedding_model") != MODEL_NAME
@@ -110,7 +111,7 @@ def main():
         parser.error("Query cannot be empty.")
     collection = open_collection()
     model = SentenceTransformer(MODEL_NAME, device=args.device,
-                                cache_folder=str(ROOT / "models"))
+                                cache_folder=str(ROOT / "models"), local_files_only=True)
     print(f"Model: {MODEL_NAME}")
     print(f"Collection: {COLLECTION_NAME}")
     print(f"Indexed chunks: {collection.count()}")
