@@ -55,25 +55,26 @@ def build_messages(query, hits):
 
 def resolve_model_path(model_path=None):
     value = model_path or os.environ.get("QWEN_MODEL_PATH")
-    if not value:
-        for folder in (ROOT / "models/qwen2.5-3b",
-                       ROOT / "models/Qwen2.5-3B-Instruct"):
-            if (folder / "config.json").is_file():
-                return str(folder)
-        # Standard Hugging Face cache, without any network downloads.
-        return MODEL_NAME
-    path = Path(value).expanduser().resolve()
-    if (path / "config.json").is_file():
-        return str(path)
-    snapshots = path / "snapshots"
-    if snapshots.is_dir():
-        candidates = [p for p in snapshots.iterdir()
-                      if (p / "config.json").is_file()]
-        if len(candidates) == 1:
-            return str(candidates[0])
+    candidates = [Path(value).expanduser()] if value else [
+        ROOT / "models/qwen2.5-3b",
+        ROOT / "models/Qwen2.5-3B-Instruct",
+        ROOT.parent / "PythonProject7/models/qwen2.5-3b",
+    ]
+    for candidate in candidates:
+        path = candidate.resolve()
+        if (path / "config.json").is_file():
+            return str(path)
+        snapshots = path / "snapshots"
+        if snapshots.is_dir():
+            valid = [p for p in snapshots.iterdir()
+                     if (p / "config.json").is_file()]
+            if len(valid) == 1:
+                return str(valid[0])
+    # Never fall back to a remote repository identifier.
     raise FileNotFoundError(
-        f"Model config.json not found in {path}. "
-        "Pass the model folder or a specific cache snapshot via --model-path."
+        "Local Qwen config.json not found. Pass --model-path "
+        "with the existing model folder. Checked: "
+        + ", ".join(str(p) for p in candidates)
     )
 
 
