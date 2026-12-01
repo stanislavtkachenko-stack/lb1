@@ -14,7 +14,8 @@ class DenseRetriever:
     def __init__(self, device="cpu"):
         self.collection = open_collection()
         self.model = SentenceTransformer(
-            MODEL_NAME, device=device, cache_folder=str(ROOT / "models")
+            MODEL_NAME, device=device, cache_folder=str(ROOT / "models"),
+            local_files_only=True
         )
 
     def search(self, query, top_k=DEFAULT_TOP_K):
