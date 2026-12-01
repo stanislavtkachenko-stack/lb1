@@ -1,9 +1,3 @@
-"""ЛР 2, завдання 1: отримання тематичної підмножини без очищення тексту.
-
-Залежності: лише стандартна бібліотека Python 3.10+.
-Запуск: python src/download_corpus.py --cache-dir PATH
-"""
-
 import argparse
 import hashlib
 import json
