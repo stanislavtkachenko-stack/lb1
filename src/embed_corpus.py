@@ -26,7 +26,6 @@ def split_for_model(text, tokenizer, limit):
         middle = len(words) // 2
         return (split_for_model(" ".join(words[:middle]), tokenizer, limit)
                 + split_for_model(" ".join(words[middle:]), tokenizer, limit))
-    # Fallback for an unusually long single word.
     if len(text) <= 1:
         raise ValueError("Text cannot be split within the model token limit.")
     middle = len(text) // 2

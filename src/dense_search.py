@@ -1,4 +1,3 @@
-"""Reusable dense retrieval for the SimpleWiki RAG system (lab 4)."""
 import argparse
 from functools import lru_cache
 from time import perf_counter
@@ -19,7 +18,6 @@ class DenseRetriever:
         )
 
     def search(self, query, top_k=DEFAULT_TOP_K):
-        # Reuse the validated encoder and cosine search from lab 3.
         hits, _ = search(self.collection, self.model, query, top_k)
         return [
             {**hit, "rank": rank, "score": hit["similarity"],
@@ -34,7 +32,6 @@ def get_retriever(device="cpu"):
 
 
 def dense_search(query, top_k=DEFAULT_TOP_K, *, device="cpu"):
-    """Return up to top_k ranked chunks without reloading the model per query."""
     if not isinstance(query, str) or not query.strip():
         raise ValueError("Query cannot be empty.")
     if not isinstance(top_k, int) or isinstance(top_k, bool) or top_k < 1:

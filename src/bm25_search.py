@@ -1,4 +1,3 @@
-"""BM25 sparse retrieval over the lab 2 corpus."""
 import argparse
 import hashlib
 import json

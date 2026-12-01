@@ -1,4 +1,3 @@
-"""Hybrid dense + BM25 retrieval via Reciprocal Rank Fusion."""
 import argparse
 from functools import lru_cache
 from time import perf_counter
@@ -14,7 +13,6 @@ def positive_integer(value, name):
 
 
 def reciprocal_rank_fusion(dense_hits, bm25_hits, top_k=DEFAULT_TOP_K, k=RRF_K):
-    """Combine ordered lists using one contribution per chunk per method."""
     positive_integer(top_k, "top_k")
     positive_integer(k, "k")
     merged = {}
