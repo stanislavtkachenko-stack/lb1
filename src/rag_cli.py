@@ -1,9 +1,16 @@
 """SimpleWiki Assistant: end-to-end local RAG CLI."""
 import argparse
 import json
+import os
 import sys
 from pathlib import Path
 from time import perf_counter
+
+# Set before importing any model or retrieval libraries.
+os.environ["HF_HUB_OFFLINE"] = "1"
+os.environ["TRANSFORMERS_OFFLINE"] = "1"
+os.environ["HF_HUB_DISABLE_TELEMETRY"] = "1"
+os.environ["ANONYMIZED_TELEMETRY"] = "False"
 
 from generate_answer import generate_validated_answer, resolve_model_path, MODEL_NAME
 from hybrid_search import hybrid_search
@@ -107,10 +114,10 @@ def main(argv=None):
         parser.error("Некоректні параметри пошуку або генерації.")
     path = resolve_model_path(args.model_path)
     kwargs = dict(top_k=args.top_k, candidate_k=args.candidate_k, rrf_k=args.rrf_k,
-                  model_path=path if Path(path).is_dir() else args.model_path,
+                  model_path=path,
                   device=args.device, embedding_device=args.embedding_device,
                   dtype=args.dtype, max_new_tokens=args.max_new_tokens, debug=args.debug)
-    print("SimpleWiki Assistant | Qwen2.5-3B-Instruct")
+    print("SimpleWiki Assistant | Qwen2.5-3B-Instruct | OFFLINE")
     print(f"Модель: {path} | Пристрій: {args.device} | Точність: {args.dtype}")
     print("Перший запит включає завантаження моделей.", flush=True)
     results = []
